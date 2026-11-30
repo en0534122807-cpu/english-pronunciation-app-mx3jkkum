@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">הגייה באנגלית</string>
+    <string name="hint_search_word">הקלד מילה באנגלית...</string>
+    <string name="btn_pronounce">השמע מילה</string>
+    <string name="title_history">היסטוריית מילים</string>
+    <string name="title_favorites">מועדפים</string>
+    <string name="title_voice_settings">הגדרות קוליות</string>
+    <string name="title_settings">הגדרות</string>
+    <string name="title_about">אודות</string>
+    <string name="msg_no_history">אין היסטוריית מילים עדיין</string>
+    <string name="msg_no_favorites">אין מילים במועדפים</string>
+    <string name="label_speech_rate">מהירות דיבור</string>
+    <string name="label_pitch">גובה צליל (Pitch)</string>
+    <string name="label_dark_mode">מצב כהה (פעיל)</string>
+    <string name="about_text">אפליקציית הגייה באנגלית מתקדמת.\nמאפשרת לחפש מילים במילון פנימי ולהשמיע אותן בדיוק רב בעזרת מנוע הדיבור של המכשיר.\n\nמפותח עבור דובר עברית הלומד אנגלית.</string>
+    <string name="clear_history">נקה היסטוריה</string>
+    <string name="added_to_favorites">נוסף למועדפים</string>
+    <string name="removed_from_favorites">הוסר מהמועדפים</string>
+</resources>
